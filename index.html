@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nagesh Garments - Uniform Order Portal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #1b365d 0%, #007bff 50%, #25D366 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      margin: 0;
+    }
+    .container {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 480px;
+    }
+    .brand-header {
+      text-align: center;
+      border-bottom: 3px solid #25D366;
+      padding-bottom: 15px;
+      margin-bottom: 22px;
+    }
+    .brand-logo-container {
+      margin: 0 auto 10px auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .brand-header p {
+      color: #555;
+      font-size: 13px;
+      margin: 4px 0 0 0;
+      font-weight: 600;
+    }
+    .contact-card {
+      background-color: #f0f7ff;
+      border-left: 4px solid #1b365d;
+      padding: 10px 12px;
+      margin-top: 12px;
+      border-radius: 4px;
+      text-align: left;
+    }
+    .contact-info {
+      font-size: 13px;
+      color: #1b365d;
+      font-weight: bold;
+    }
+    .address-info {
+      font-size: 12px;
+      color: #444;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+    .maps-link {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 12px;
+      color: #0066cc;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .maps-link:hover {
+      text-decoration: underline;
+    }
+    .form-group {
+      margin-bottom: 16px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #222;
+      font-size: 14px;
+    }
+    .required-star {
+      color: #d9534f;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #cccccc;
+      border-radius: 8px;
+      font-size: 14px;
+      background-color: #fafafa;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #007bff;
+      background-color: #fff;
+    }
+    .btn-whatsapp {
+      width: 100%;
+      background-color: #25D366;
+      color: white;
+      border: none;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+      box-shadow: 0 4px 10px rgba(37, 211, 102, 0.4);
+      transition: background-color 0.2s ease;
+    }
+    .btn-whatsapp:hover {
+      background-color: #1ebc57;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="brand-header">
+      <!-- Clean, Sharp Text Logo matching your reference design -->
+      <div class="brand-logo-container">
+        <svg width="280" height="75" viewBox="0 0 280 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- 'NAGESH' Full Bold Heading -->
+          <text x="5" y="42" font-family="'Arial Black', Impact, sans-serif" font-weight="900" font-size="44" fill="#000000" letter-spacing="2">NAGESH</text>
+          
+          <!-- Purple Underline -->
+          <line x1="5" y1="50" x2="275" y2="50" stroke="#2c2869" stroke-width="3"/>
+          
+          <!-- 'GARMENTS' Purple Subtext -->
+          <text x="5" y="68" font-family="'Arial Black', sans-serif" font-weight="900" font-size="18" fill="#4a2681" letter-spacing="7.5">GARMENTS</text>
+        </svg>
+      </div>
+
+      <p>Custom Tailoring & Uniform Measurement Portal</p>
+      
+      <div class="contact-card">
+        <div class="contact-info">Prop: Balakrishna Phutanghar | Ph: +91 9886350394</div>
+        <div class="address-info">📍 Kalaburagi, Karnataka - 585101</div>
+        <a href="https://maps.google.com/?q=Nagesh+Garments+Kalaburagi+585101" target="_blank" class="maps-link">View Store on Google Maps ↗</a>
+      </div>
+    </div>
+
+    <form id="uniformForm">
+      <!-- Institution Name (Optional) -->
+      <div class="form-group">
+        <label for="schoolName">Institution / School / College Name</label>
+        <input type="text" id="schoolName" placeholder="e.g. MR Medical College / Air Force School" />
+      </div>
+
+      <!-- Customer Name (Optional) -->
+      <div class="form-group">
+        <label for="studentName">Customer / Student Name</label>
+        <input type="text" id="studentName" placeholder="Enter full name" />
+      </div>
+
+      <!-- Class / Department / Year (Optional) -->
+      <div class="form-group">
+        <label for="studentClass">Class / Department / Year</label>
+        <input type="text" id="studentClass" placeholder="e.g. MBBS 1st Year / Class 10-A" />
+      </div>
+
+      <!-- Roll / ID Number (Optional) -->
+      <div class="form-group">
+        <label for="rollNo">Roll / ID Number</label>
+        <input type="text" id="rollNo" placeholder="Enter Roll or ID number" />
+      </div>
+
+      <!-- Uniform Type (Optional) -->
+      <div class="form-group">
+        <label for="uniformType">Uniform Type</label>
+        <select id="uniformType">
+          <option value="">-- Select Type --</option>
+          <option value="Shirt & Pant">Shirt & Pant</option>
+          <option value="Shirt & Skirt">Shirt & Skirt</option>
+        </select>
+      </div>
+
+      <!-- Shirt Size (Optional) -->
+      <div class="form-group">
+        <label for="shirtSize">Shirt Size / Length</label>
+        <input type="text" id="shirtSize" placeholder="e.g. 38 / 30 inches" />
+      </div>
+
+      <!-- Pant / Skirt Size (Optional) -->
+      <div class="form-group">
+        <label for="pantSize">Pant / Skirt Waist Size</label>
+        <input type="text" id="pantSize" placeholder="e.g. 32 inches" />
+      </div>
+
+      <!-- Contact Number (STRICTLY MANDATORY) -->
+      <div class="form-group">
+        <label for="contactNo">Contact Number <span class="required-star">*</span></label>
+        <input type="tel" id="contactNo" placeholder="Enter 10-digit mobile number" required />
+      </div>
+
+      <!-- Additional Comments (Optional) -->
+      <div class="form-group">
+        <label for="comments">Additional Comments / Special Instructions</label>
+        <textarea id="comments" rows="3" placeholder="Specify fitting adjustments, extra pockets, etc."></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="button" class="btn-whatsapp" onclick="sendToWhatsApp()">
+        Send Order on WhatsApp
+      </button>
+    </form>
+  </div>
+
+  <script>
+    function sendToWhatsApp() {
+      const balakrishnaPhoneNumber = "919886350394"; 
+
+      const contact = document.getElementById("contactNo").value;
+      const school = document.getElementById("schoolName").value;
+      const student = document.getElementById("studentName").value;
+      const studentClass = document.getElementById("studentClass").value;
+      const roll = document.getElementById("rollNo").value;
+      const uniform = document.getElementById("uniformType").value;
+      const shirt = document.getElementById("shirtSize").value;
+      const pant = document.getElementById("pantSize").value;
+      const comments = document.getElementById("comments").value;
+
+      // Only Contact Number is mandatory
+      if (!contact.trim()) {
+        alert("Please enter your Contact Number before sending!");
+        return;
+      }
+
+      let message = `*NEW UNIFORM ORDER - NAGESH GARMENTS*%0A%0A` +
+        `*Contact Number:* ${encodeURIComponent(contact)}`;
+
+      if (school.trim() !== "") message += `%0A*Institution:* ${encodeURIComponent(school)}`;
+      if (student.trim() !== "") message += `%0A*Customer Name:* ${encodeURIComponent(student)}`;
+      if (studentClass.trim() !== "") message += `%0A*Class/Dept/Year:* ${encodeURIComponent(studentClass)}`;
+      if (roll.trim() !== "") message += `%0A*Roll/ID No:* ${encodeURIComponent(roll)}`;
+      if (uniform.trim() !== "") message += `%0A*Uniform Type:* ${encodeURIComponent(uniform)}`;
+      if (shirt.trim() !== "") message += `%0A*Shirt Size:* ${encodeURIComponent(shirt)}`;
+      if (pant.trim() !== "") message += `%0A*Pant/Skirt Size:* ${encodeURIComponent(pant)}`;
+      if (comments.trim() !== "") message += `%0A*Special Instructions:* ${encodeURIComponent(comments)}`;
+
+      const whatsappURL = `https://wa.me/${balakrishnaPhoneNumber}?text=${message}`;
+      window.open(whatsappURL, "_blank");
+    }
+  </script>
+
+</body>
+</html>
